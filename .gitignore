@@ -28,3 +28,8 @@ dist-ssr
 
 # Cross Device Features
 release
+supabase/.temp/cli-latest
+supabase/.temp/gotrue-version
+supabase/.temp/linked-project.json
+supabase/.temp/storage-migration
+supabase/.temp/storage-version
